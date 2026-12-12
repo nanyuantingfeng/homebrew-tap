@@ -1,9 +1,9 @@
 class Broom < Formula
   desc "Fast, honest disk-space tool for macOS (CLI)"
   homepage "https://github.com/nanyuantingfeng/broom"
-  url "https://github.com/nanyuantingfeng/broom/releases/download/v0.0.1/broom-0.0.1-macos.zip"
-  version "0.0.1"
-  sha256 "9d1edceb4725abf9c58119947b2d71b1efca38313c57d983e994368cd1b2cee3"
+  url "https://github.com/nanyuantingfeng/broom/releases/download/v0.0.2/broom-0.0.2-macos.zip"
+  version "0.0.2"
+  sha256 "d9ea07d6987a39e48b94d6d5e59915183648975795235835a02131e079e40476"
   license "MIT"
 
   depends_on :macos
