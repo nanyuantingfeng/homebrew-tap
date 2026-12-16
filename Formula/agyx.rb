@@ -1,25 +1,25 @@
 class Agyx < Formula
   desc "A native Tern frontend for the official Antigravity CLI over ACP"
   homepage "https://github.com/nanyuantingfeng/tern-agy#readme"
-  version "1.0.2"
+  version "1.0.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nanyuantingfeng/tern-agy/releases/download/v1.0.2/agyx-aarch64-apple-darwin.tar.xz"
-      sha256 "6411447f7bde623c9c50f399040df3ac5cdd57730d566704a9524ed3bfbd14c4"
+      url "https://github.com/nanyuantingfeng/tern-agy/releases/download/v1.0.3/agyx-aarch64-apple-darwin.tar.xz"
+      sha256 "6b1a07033b3e4032ee8a9fcf5c088d7af8234a288b422a336b18395d53610714"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nanyuantingfeng/tern-agy/releases/download/v1.0.2/agyx-x86_64-apple-darwin.tar.xz"
-      sha256 "d4545d26b27b4c35ddd7c039aa2161d7584e06a6562d3e9a4beda4290a627b2d"
+      url "https://github.com/nanyuantingfeng/tern-agy/releases/download/v1.0.3/agyx-x86_64-apple-darwin.tar.xz"
+      sha256 "893c706cf2298138fdeb37b72137779177744485e526f2e7023c074bf5dedf8f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nanyuantingfeng/tern-agy/releases/download/v1.0.2/agyx-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3f116e88ddc167287c370b05181b3ba29d0c8fe6e1eef4e5d563aba160e647df"
+      url "https://github.com/nanyuantingfeng/tern-agy/releases/download/v1.0.3/agyx-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a5b98757cb5616e7749153f2d51f9c92024f99339f342d71a46c548061bc87bb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nanyuantingfeng/tern-agy/releases/download/v1.0.2/agyx-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "fc70c56963d0864317eea72fdc4a51c6b70f16d168f9644569112a2d50ab39dc"
+      url "https://github.com/nanyuantingfeng/tern-agy/releases/download/v1.0.3/agyx-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "d7ec3ef01e1930b1bc969f9b6fe287c695668c1ec3312cbd91508c2181e82846"
     end
   end
   license "MIT"
