@@ -1,25 +1,25 @@
 class Baixar < Formula
   desc "Native pure-Rust system tray download manager (HTTP/HTTPS + BitTorrent)"
   homepage "https://github.com/nanyuantingfeng/baixar"
-  version "0.0.1"
+  version "0.0.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/nanyuantingfeng/baixar/releases/download/v#{version}/baixar-v#{version}-macos-arm64.tar.gz"
-      sha256 "a2ac6fb6eb9c5a322409c1bc6b5cb13b9a106dba4a5f42f6346309677aaa696b"
+      sha256 "3292e216cc3dc7347f42335e084b42b9a0cbff51518b233064f92482002a4d77"
     end
 
     on_intel do
       url "https://github.com/nanyuantingfeng/baixar/releases/download/v#{version}/baixar-v#{version}-macos-x86_64.tar.gz"
-      sha256 "8394bdfe49671804156fde796e64c3c9e20d5072a98ec6e986d0bc240edec6c7"
+      sha256 "c7592300a578765eb25407d952622988e6be23868d40e191d17b974b8c6c7d97"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/nanyuantingfeng/baixar/releases/download/v#{version}/baixar-v#{version}-linux-x86_64.tar.gz"
-      sha256 "85c67d367a817ea332930d9b013dc5883e1efab3de5e28cb449a5275212237af"
+      sha256 "c5e0cd7ecaa6ac2a8fb6859a35e9eeacef76c8e7dba975df87910c29c948087e"
     end
   end
 
