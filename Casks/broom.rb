@@ -1,6 +1,6 @@
 cask "broom" do
-  version "0.0.4"
-  sha256 "e60e4e9278be51ab1921ba81ae94d3460519cf3d39a338c48a76970e23b0b197"
+  version "0.0.5"
+  sha256 "525b3f22b81e9ce8823baa3c09791518919d7e3ba34dc23979f52a4cc03589a3"
 
   url "https://github.com/nanyuantingfeng/broom/releases/download/v#{version}/Broom-#{version}.dmg"
   name "Broom"
