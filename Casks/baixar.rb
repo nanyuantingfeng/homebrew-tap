@@ -1,9 +1,9 @@
 cask "baixar" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.0.3"
-  sha256 arm:   "1069f2fb4af68424aba82095be11fb1a13e1b3c6e8b08daa6dff80ca622d801e",
-         intel: "0159f045521cf24d951cfab389d6f557ef824528136b0175b34b8f540403d705"
+  version "0.0.4"
+  sha256 arm:   "c0a360f8309ba09708f1ba83f146a247c7fba1ada5821d0df8c19355de3212f6",
+         intel: "5b25724abf3e25f27cbc7423ea7e1750b9ad9132ca0f60554b027fd846293a2f"
 
   url "https://github.com/nanyuantingfeng/baixar/releases/download/v#{version}/Baixar-v#{version}-macos-#{arch}.app.zip"
   name "Baixar"
